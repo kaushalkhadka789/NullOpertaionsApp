@@ -40,6 +40,14 @@ namespace NullOperationsApp
             ageChecker.CheckAgeCategory();
 
             Console.WriteLine("\nAll tasks executed successfully!");
+
+            // ===== Task 4: Switch Case (Day of the Week) =====
+            Console.WriteLine("=== Task 4: Switch Case (Day of the Week) ===");
+            DayChecker dayChecker = new DayChecker();
+            dayChecker.ShowDayOfWeek();
+            Console.WriteLine("\nTask 4 completed successfully!");
+
+            Console.WriteLine("\nAll tasks executed successfully!");
             Console.ReadKey();
         }
     }
